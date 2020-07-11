@@ -4,6 +4,7 @@ Para voltar a tela principal de personagem [clique aqui](https://github.com/Shir
 
 Essa página é dedicada para um Passo A Passo de como criar um personagem do zero utilizando scripts que já existem.
 Para mais informações sobre cada script, a lista de todos os scripts relevantes se encontram na página principal de [Personagem](https://github.com/Shiramizo/DeadWaves/wiki/Personagem).
+Ela será atualizada conforme novos elementos de personagem são adicionados.
 
 ***
 ## 1- Criação básica
